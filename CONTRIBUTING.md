@@ -19,7 +19,7 @@ Before contributing, please understand The Referee's core philosophy:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/the-referee.git
+   git clone https://github.com/strategysamuel/the-referee.git
    cd the-referee
    ```
 

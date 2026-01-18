@@ -2,9 +2,10 @@
 
 > *A decision-steering AI agent that transforms traditional Q&A into structured decision facilitation*
 
-[![Tests](https://img.shields.io/badge/tests-106%20passing-brightgreen)](tests/)
+[![Tests](https://img.shields.io/badge/tests-106%20passing-brightgreen)](https://github.com/strategysamuel/the-referee/tree/main/tests)
 [![Python](https://img.shields.io/badge/python-3.8%2B-blue)](https://python.org)
-[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-green)](https://github.com/strategysamuel/the-referee/blob/main/LICENSE)
+[![GitHub](https://img.shields.io/badge/github-strategysamuel%2Fthe--referee-blue)](https://github.com/strategysamuel/the-referee)
 
 **The Referee** helps you make informed decisions by comparing options, analyzing trade-offs, and surfacing constraint conflicts. Unlike traditional AI assistants that provide single "correct" answers, The Referee guides you toward reasoned choices through systematic analysis.
 
@@ -24,7 +25,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/the-referee.git
+git clone https://github.com/strategysamuel/the-referee.git
 cd the-referee
 
 # Install dependencies
@@ -243,13 +244,13 @@ pytest.ini                 # Test configuration
 
 ## 🤝 Contributing
 
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
+We welcome contributions! Please see our [Contributing Guidelines](https://github.com/strategysamuel/the-referee/blob/main/CONTRIBUTING.md) for details.
 
 ### Development Setup
 
 ```bash
 # Clone and setup
-git clone https://github.com/yourusername/the-referee.git
+git clone https://github.com/strategysamuel/the-referee.git
 cd the-referee
 pip install -r requirements.txt
 
@@ -262,7 +263,7 @@ python -m pytest tests/ --cov=the_referee --cov-report=html
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/strategysamuel/the-referee/blob/main/LICENSE) file for details.
 
 ## 🏆 Kiro Heroes Week 6
 
